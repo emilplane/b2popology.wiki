@@ -1,0 +1,1 @@
+Welcome to the Battles 2 Popology documentation! This documentation is for the upcoming 1.0 version of the website, which is currently in heavy development. 
